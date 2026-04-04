@@ -1,5 +1,5 @@
- Hi there 👋, I'm Muhammad Wisal! M.sc Physics
-🔭 Machine Learning/Computational Physics
+ Hi there 👋, I'm Muhammad Wisal! M.sc Physics B.Sc EE
+🔭 Developer/Computational Physics
 
                                                                            
 
