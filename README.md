@@ -9,24 +9,10 @@
 [![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=wisabd&layout=compact&theme=radical)](https://github.com/wisabd)
 
 
-### Technologies & Tools
-- 🧬 Python, SQL, Docker, Git
-- 🌐 AWS (Sagemaker, Lambda, S3)
+
 
 
 ## 🚀 Pinned Projects
-
-### [European Union Credit Card Fraud Detection Using Machine Learning](https://github.com/wisabd/CreditFraudML)
-![GitHub Stars](https://img.shields.io/github/stars/wisabd/BolognaGAN?style=social)  
-🌟   Two sagemaker models (XGBoost, Random Cut Forrest) deployed, models evoked using API gateway with a lambda function that
-invokes both models and stores their response, for further analysis.
-🌟  Determine classifier accuracy between Logistic Regression, KNearest, Support Vector Classifier, Decision Tree Classifier to detect
-fraudulent credit card transactions.  Implement Synthetic Minority Oversampling technique (SMOTE)  
-🔧 **Tech Stack:** AWS Lambda, SMOTE, AWS Sagemaker, S3, XGBoost, sklearn, SMOTE, scipy, seaborn
-<p align="left">
-<img width="248" alt="Screenshot 2025-04-24 005656" src="https://github.com/user-attachments/assets/7b1b254b-5bad-482f-bfb0-ea1590bb481b" />
-</p>
-
 
   
 
