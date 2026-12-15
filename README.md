@@ -21,6 +21,7 @@
 - 🔨 I build LLM products people use, and I measure whether they work: test sets, cost and latency tracking, model comparisons.
 - 🇰🇷 Building **한자하자 Hanja Haja**, a live AI Korean tutor for TOPIK learners.
 - 📈 3 years of data and ML engineering: CERN ATLAS research, Punjab Government education data, and client work for PHOTINDE.
+- 🎓 Starting an M.Sc. in AI in Daejeon in March 2027, and open to AI application engineering internships and roles in Daejeon, Seoul and Pangyo.
 - 💬 한국어로도 편하게 연락 주세요.
 
 ---
@@ -78,8 +79,8 @@ Nine graduate projects from Professor Metcalf's class at the University of Bolog
 ### 🧩 LeetCode
 
 <p align="left">
-  <a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME/">
-    <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Inter&ext=heatmap" alt="LeetCode stats" />
+  <a href="https://leetcode.com/u/Code4Truth/">
+    <img src="https://leetcard.jacoblin.cool/Code4Truth?theme=dark&font=Inter&ext=heatmap" alt="LeetCode stats" />
   </a>
 </p>
 
@@ -114,8 +115,6 @@ Working through a pattern-by-pattern interview plan, plus ML algorithms written 
 
 <p align="left">
   <a href="https://github.com/wisabd">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Code4Truth&layout=compact&theme=radical" alt="Top languages" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wisabd&layout=compact&theme=radical" alt="Top languages" />
   </a>
 </p>
-
-
