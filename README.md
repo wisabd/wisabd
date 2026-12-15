@@ -21,7 +21,6 @@
 - 🔨 I build LLM products people use, and I measure whether they work: test sets, cost and latency tracking, model comparisons.
 - 🇰🇷 Building **한자하자 Hanja Haja**, a live AI Korean tutor for TOPIK learners.
 - 📈 3 years of data and ML engineering: CERN ATLAS research, Punjab Government education data, and client work for PHOTINDE.
-- 🎓 Starting an M.Sc. in AI in Daejeon in March 2027, and open to AI application engineering internships and roles in Daejeon, Seoul and Pangyo.
 - 💬 한국어로도 편하게 연락 주세요.
 
 ---
